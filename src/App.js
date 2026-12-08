@@ -251,7 +251,7 @@ function Footer() {
         <p>
           © 2026 Saiprakash Palanivel. Made with love for explorers.
           {" "} | {" "}
-          <a href="/LICENSE" target="_blank" rel="noopener noreferrer">
+          <a href="{`${process.env.PUBLIC_URL}/LICENSE.txt}" target="_blank" rel="noopener noreferrer">
             MIT License
           </a>
         </p>
