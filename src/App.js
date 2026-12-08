@@ -248,7 +248,13 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 Wanderlust. Made with love for explorers.</p>
+        <p>
+          © 2026 Saiprakash Palanivel. Made with love for explorers.
+          {" "} | {" "}
+          <a href="/LICENSE" target="_blank" rel="noopener noreferrer">
+            MIT License
+          </a>
+        </p>
       </div>
     </footer>
   );
