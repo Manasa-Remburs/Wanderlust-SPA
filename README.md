@@ -1,5 +1,7 @@
 # 🌍 Wanderlust
 
+[![CI](https://github.com/Saiprkash/Wanderlust-SPA/actions/workflows/ci.yml/badge.svg)](https://github.com/Saiprkash/Wanderlust-SPA/actions/workflows/ci.yml)
+
 Wanderlust is a React-based travel discovery website that helps users explore beautiful destinations around the world through a clean and interactive interface.
 
 ## ✨ Features
